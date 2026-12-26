@@ -16,7 +16,7 @@ Complete this table after training the baseline model (Problem 2). Include the s
 
 | Model | Validation PPL ↓ | Test PPL ↓ | Parameters |
 | :--- | ---: | ---: | ---: |
-| Baseline (Problem 2) | [TODO] | [TODO] | [TODO] |
+| Baseline (Problem 2) | 8.1753 | 8.0282 | 4,902,400 |
 
 **Report:** [Final report PDF](report/final_report.pdf) (create the `report/` directory yourself).
 
